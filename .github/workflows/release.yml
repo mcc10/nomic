@@ -12,8 +12,8 @@ jobs:
         run: |
           v="v$(cat VERSION)"
           if gh release view "$v" > /dev/null 2>&1; then
-            gh release upload "$v" Nomic-Windows.zip Nomic.apk --clobber
+            gh release upload "$v" Nomic-Windows.zip Nomic.apk Nomic-web.zip --clobber
             gh release edit "$v" --notes-file NOTES.md
           else
-            gh release create "$v" Nomic-Windows.zip Nomic.apk --target main --title "Nomic $(cat VERSION)" --notes-file NOTES.md --latest
+            gh release create "$v" Nomic-Windows.zip Nomic.apk Nomic-web.zip --target main --title "Nomic $(cat VERSION)" --notes-file NOTES.md --latest
           fi
