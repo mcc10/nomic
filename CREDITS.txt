@@ -2,5 +2,8 @@ NOMIC
 A game by mcc10, made with Claude.
 After the game Nomic by Peter Suber (1982), where changing the rules is the move.
 
+Copyright (C) 2026 mcc10. Free software under the GNU Affero General Public License, version 3 or later, with no warranty.
+Source code: https://github.com/mcc10/nomic
+
 Made with Godot Engine. Copyright (c) 2014-present Godot Engine contributors, (c) 2007-2014 Juan Linietsky, Ariel Manzur. MIT license: https://godotengine.org/license
 Font: Archivo Narrow, SIL Open Font License 1.1 (fonts/OFL.txt).

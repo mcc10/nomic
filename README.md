@@ -47,6 +47,10 @@ Headphones help. One of the levels is played in the dark.
 
 The whole game is in [source/](source). Open that folder in [Godot](https://godotengine.org) 4.5 and press Play. [Its README](source/README.md) says which file does what, and how a new version is made.
 
+## License
+
+Nomic is free and open source under the GNU Affero General Public License, version 3 or later (see [LICENSE](LICENSE)). Play it, change it and share it. If you share your own version, or put it online for others to use, share its source code under the same license. Parts by others keep their own licenses: see [CREDITS.txt](CREDITS.txt).
+
 ---
 
 After the game Nomic by Peter Suber (1982), where changing the rules is the move. Made with [Godot Engine](https://godotengine.org). See [CREDITS.txt](CREDITS.txt).

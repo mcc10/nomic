@@ -78,3 +78,7 @@ This folder on `main` is the current copy of the game. Start every change from h
 2. After changing an instrument in `composer.gd`, record them again for browsers and phones: `godot --headless --path . res://tests/bake.tscn`.
 3. In Project > Export, raise the Android version code and name. Export Windows, Web and Android with the presets that are there. An Android update has to be signed with the same key as before; the key is not in this repository.
 4. On the branch `downloads`, replace `Nomic-Windows.zip`, `Nomic.apk` and `Nomic-web.zip`, change `VERSION` and `NOTES.md`, and push. GitHub makes the release by itself. The same `Nomic-web.zip` goes on itch.io.
+
+## License
+
+GNU Affero General Public License, version 3 or later: see `LICENSE`. The font keeps its own, in `fonts/OFL.txt`.
