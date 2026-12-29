@@ -1,0 +1,19 @@
+# Whatever is on this branch becomes the newest release. To publish a new version: replace the files, change VERSION and NOTES.md, push.
+name: Release
+on:
+  push: { branches: [downloads] }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          v="v$(cat VERSION)"
+          if gh release view "$v" > /dev/null 2>&1; then
+            gh release upload "$v" Nomic-Windows.zip Nomic.apk --clobber
+            gh release edit "$v" --notes-file NOTES.md
+          else
+            gh release create "$v" Nomic-Windows.zip Nomic.apk --target main --title "Nomic $(cat VERSION)" --notes-file NOTES.md --latest
+          fi
