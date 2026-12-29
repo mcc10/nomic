@@ -6,6 +6,12 @@ Five musicians have lost their spirit sounds. Choose one, travel through eleven 
 
 ![Choose your musician](pictures/menu.png)
 
+## Watch
+
+[![The whole story, played through, on YouTube](pictures/playthrough.png)](https://youtu.be/V4hQJJRBss4)
+
+The whole story in seven minutes, played by the game itself.
+
 ## Download
 
 | | |
