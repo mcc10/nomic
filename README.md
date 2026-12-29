@@ -43,6 +43,10 @@ Every level explains itself first, and waits until you are ready. Start on **Eas
 
 Headphones help. One of the levels is played in the dark.
 
+## The source
+
+The whole game is in [source/](source). Open that folder in [Godot](https://godotengine.org) 4.5 and press Play. [Its README](source/README.md) says which file does what, and how a new version is made.
+
 ---
 
 After the game Nomic by Peter Suber (1982), where changing the rules is the move. Made with [Godot Engine](https://godotengine.org). See [CREDITS.txt](CREDITS.txt).
